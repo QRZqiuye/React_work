@@ -99,6 +99,18 @@ function App2() {
   )
 }
 
+function Counter() {
+  const [count, setCount] = useState(0);
+
+  return (
+    <div>
+      <h1>현재 카운트: {count}</h1>
+      <button onClick={() => setCount(count + 1)}> + 증가 </button>
+      <button onClick={() => setCount(count - 1)}> - 증가 </button>
+    </div>
+  )
+}
+
 createRoot(document.getElementById('root')!).render(
   <>
     <Box1 />
@@ -106,5 +118,6 @@ createRoot(document.getElementById('root')!).render(
     <App />
     <App1 />
     <App2 />
+    <Counter />
   </>
 )
